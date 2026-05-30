@@ -1,0 +1,244 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-text-primary font-sans antialiased;
+    background-image:
+      radial-gradient(circle at top right, rgba(100, 255, 218, 0.05) 0%, transparent 40%),
+      radial-gradient(circle at bottom left, rgba(0, 217, 255, 0.05) 0%, transparent 40%);
+    background-attachment: fixed;
+  }
+
+  html.light body {
+    @apply bg-slate-50 text-slate-900;
+    background-image: none;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: rgba(17, 34, 64, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(100, 255, 218, 0.1);
+  }
+
+  html.light .glass-panel {
+    background: rgba(255, 255, 255, 0.85);
+    border-color: rgba(0, 107, 88, 0.15);
+  }
+
+  .ambient-glow-hover {
+    @apply transition-all duration-300;
+  }
+
+  .ambient-glow-hover:hover {
+    box-shadow: 0 0 30px rgba(100, 255, 218, 0.15);
+    border-color: rgba(100, 255, 218, 0.5);
+    transform: translateY(-4px);
+  }
+
+  .tech-tag {
+    background: rgba(100, 255, 218, 0.05);
+    border: 1px solid rgba(100, 255, 218, 0.2);
+    @apply transition-all duration-200;
+  }
+
+  .tech-tag:hover {
+    background: rgba(100, 255, 218, 0.1);
+    border-color: #64ffda;
+  }
+
+  .btn-primary-sweep {
+    @apply relative overflow-hidden font-mono text-label-mono font-bold rounded transition-transform;
+    background: linear-gradient(90deg, #64ffda, #00d9ff);
+    color: #002019;
+    z-index: 1;
+  }
+
+  .btn-primary-sweep::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    transform: skewX(-20deg);
+    z-index: -1;
+    transition: left 0.5s ease;
+  }
+
+  .btn-primary-sweep:hover::before {
+    left: 150%;
+  }
+
+  .btn-outline {
+    @apply font-mono text-label-mono text-primary border border-primary-container/30 px-8 py-4 rounded transition-all duration-300;
+  }
+
+  .btn-outline:hover {
+    background: rgba(100, 255, 218, 0.1);
+    border-color: #5ffbd6;
+  }
+
+  .light-sweep {
+    @apply relative overflow-hidden;
+  }
+
+  .light-sweep::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.1), transparent);
+    transform: rotate(45deg) translateX(-100%);
+    transition: transform 0.6s ease;
+  }
+
+  .light-sweep:hover::after {
+    transform: rotate(45deg) translateX(100%);
+  }
+
+  .nav-link {
+    @apply relative font-mono text-label-mono pb-1 transition-colors;
+  }
+
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #64ffda;
+    transition: width 0.3s ease;
+  }
+
+  .nav-link:hover::after,
+  .nav-link-active::after {
+    width: 100%;
+  }
+
+  .timeline-line {
+    width: 1px;
+    background: linear-gradient(to bottom, #64ffda 0%, rgba(100, 255, 218, 0.1) 100%);
+  }
+
+  .abstract-card {
+    background: linear-gradient(145deg, #112036 0%, #041329 100%);
+    border: 1px solid rgba(100, 255, 218, 0.1);
+    @apply relative overflow-hidden;
+  }
+
+  .abstract-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(100, 255, 218, 0.1) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(100, 255, 218, 0.1) 1px, transparent 1px);
+    background-size: 24px 24px;
+    opacity: 0.3;
+  }
+
+  .mesh-bg {
+    background:
+      radial-gradient(at 0% 0%, rgba(17, 34, 64, 0.5) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, rgba(0, 217, 255, 0.05) 0px, transparent 50%);
+  }
+
+  .particle-bg {
+    background-image: radial-gradient(circle at 50% 50%, rgba(100, 255, 218, 0.03) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .input-glow {
+    @apply w-full bg-surface-container font-sans text-body-md text-primary border border-border-low-opacity rounded-lg px-4 py-3 transition-all;
+  }
+
+  .input-glow:focus {
+    outline: none;
+    border-color: #64ffda;
+    box-shadow: 0 0 15px rgba(100, 255, 218, 0.15);
+  }
+
+  .material-icon {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    display: inline-block;
+    white-space: nowrap;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .typewriter-cursor {
+    display: inline-block;
+    width: 2px;
+    height: 1em;
+    background-color: #ccd6f6;
+    vertical-align: text-bottom;
+    animation: blink 1s step-end infinite;
+    margin-left: 4px;
+  }
+
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { opacity: 0.5; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(1.05); }
+  }
+
+  @keyframes scroll-bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-10px); }
+    60% { transform: translateY(-5px); }
+  }
+
+  .ambient-glow-orb {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(100, 255, 218, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+    filter: blur(40px);
+    z-index: -1;
+    pointer-events: none;
+    animation: pulse-glow 8s infinite alternate;
+  }
+
+  .scroll-indicator {
+    animation: scroll-bounce 2s infinite;
+  }
+
+  .abstract-preview {
+    background:
+      linear-gradient(135deg, rgba(100, 255, 218, 0.08) 0%, transparent 50%),
+      linear-gradient(225deg, rgba(0, 217, 255, 0.08) 0%, transparent 50%),
+      #1c2a41;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translate(-50%, 8px); }
+    to { opacity: 1; transform: translate(-50%, 0); }
+  }
+
+  @keyframes slideIn {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+  }
+}

@@ -1,0 +1,62 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        background: '#041329',
+        surface: '#041329',
+        'surface-dim': '#041329',
+        'surface-bright': '#2c3951',
+        'surface-container-lowest': '#010e24',
+        'surface-container-low': '#0d1c32',
+        'surface-container': '#112036',
+        'surface-container-high': '#1c2a41',
+        'surface-container-highest': '#27354c',
+        'surface-variant': '#27354c',
+        'text-primary': '#CCD6F6',
+        'text-muted': '#8892B0',
+        'bg-hover': '#233554',
+        'primary-container': '#5ffbd6',
+        'primary-fixed-dim': '#38debb',
+        'secondary-container': '#00d9ff',
+        'secondary-fixed-dim': '#00d9ff',
+        'border-low-opacity': 'rgba(100, 255, 218, 0.1)',
+        primary: '#ffffff',
+        tertiary: '#ffffff',
+        'on-primary-fixed': '#002019',
+      },
+      borderRadius: {
+        DEFAULT: '0.5rem',
+        lg: '0.75rem',
+        xl: '1rem',
+      },
+      spacing: {
+        gutter: '24px',
+        'section-padding': '120px',
+        unit: '8px',
+        'margin-mobile': '24px',
+        'margin-desktop': '80px',
+      },
+      fontFamily: {
+        sans: ['Geist', 'Inter', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['80px', { lineHeight: '1.1', letterSpacing: '-0.04em', fontWeight: '600' }],
+        'headline-lg': ['48px', { lineHeight: '1.2', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'headline-lg-mobile': ['32px', { lineHeight: '1.2', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'headline-md': ['32px', { lineHeight: '1.3', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '1.6', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.6', fontWeight: '400' }],
+        'label-mono': ['14px', { lineHeight: '1.5', letterSpacing: '0.05em', fontWeight: '500' }],
+        'code-sm': ['13px', { lineHeight: '1.5', fontWeight: '400' }],
+      },
+      maxWidth: {
+        canvas: '1440px',
+      },
+    },
+  },
+  plugins: [],
+}

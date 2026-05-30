@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>项目经历 &amp; 精选项目 - 你的名字</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        /* Kinetic Minimalism Custom Styles */
+        body {
+            background-color: #0A192F; /* Fallback base level */
+            background-image: radial-gradient(circle at top right, rgba(100, 255, 218, 0.05) 0%, transparent 40%),
+                              radial-gradient(circle at bottom left, rgba(0, 217, 255, 0.05) 0%, transparent 40%);
+            background-attachment: fixed;
+        }
+
+        .glass-panel {
+            background: rgba(17, 34, 64, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(100, 255, 218, 0.1);
+        }
+
+        .ambient-glow:hover {
+            box-shadow: 0 0 30px rgba(100, 255, 218, 0.15);
+            border-color: rgba(100, 255, 218, 0.5);
+            transform: translateY(-4px);
+        }
+
+        .magnetic-effect {
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .timeline-line {
+            width: 1px;
+            background: linear-gradient(to bottom, #64FFDA 0%, rgba(100, 255, 218, 0.1) 100%);
+        }
+
+        .tech-tag {
+            background: rgba(100, 255, 218, 0.05);
+            border: 1px solid rgba(100, 255, 218, 0.2);
+            transition: all 0.2s ease;
+        }
+        .tech-tag:hover {
+            background: rgba(100, 255, 218, 0.1);
+            border-color: #64FFDA;
+        }
+        
+        .light-sweep {
+            position: relative;
+            overflow: hidden;
+        }
+        .light-sweep::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(to right, transparent, rgba(255,255,255,0.1), transparent);
+            transform: rotate(45deg) translateX(-100%);
+            transition: transform 0.6s ease;
+        }
+        .light-sweep:hover::after {
+            transform: rotate(45deg) translateX(100%);
+        }
+
+        /* Nav underline animation */
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0%;
+            height: 2px;
+            background-color: #64FFDA; /* primary config color concept */
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .nav-link-active::after {
+            width: 100%;
+        }
+    </style>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-secondary-container": "#005b6c",
+                "surface-bright": "#2c3951",
+                "surface-tint": "#38debb",
+                "background": "#041329",
+                "secondary-fixed": "#aeecff",
+                "tertiary-fixed-dim": "#b6c6ed",
+                "on-tertiary-fixed-variant": "#374767",
+                "on-primary-fixed-variant": "#005142",
+                "on-primary-fixed": "#002019",
+                "surface-container-high": "#1c2a41",
+                "text-primary": "#CCD6F6",
+                "secondary-container": "#00d9ff",
+                "inverse-surface": "#d6e3ff",
+                "outline-variant": "#3c4a45",
+                "tertiary": "#ffffff",
+                "text-muted": "#8892B0",
+                "surface-container-low": "#0d1c32",
+                "surface-container": "#112036",
+                "on-tertiary-fixed": "#091b39",
+                "on-tertiary-container": "#556486",
+                "error": "#ffb4ab",
+                "on-tertiary": "#20304f",
+                "on-error": "#690005",
+                "outline": "#85948e",
+                "on-surface": "#d6e3ff",
+                "inverse-primary": "#006b58",
+                "on-secondary-fixed-variant": "#004e5d",
+                "primary": "#ffffff",
+                "on-primary": "#00382d",
+                "primary-container": "#5ffbd6",
+                "on-secondary": "#003641",
+                "inverse-on-surface": "#233148",
+                "surface": "#041329",
+                "on-error-container": "#ffdad6",
+                "primary-fixed-dim": "#38debb",
+                "on-surface-variant": "#bacac3",
+                "surface-container-highest": "#27354c",
+                "on-background": "#d6e3ff",
+                "tertiary-fixed": "#d8e2ff",
+                "on-secondary-fixed": "#001f26",
+                "secondary": "#aeecff",
+                "tertiary-container": "#d8e2ff",
+                "surface-dim": "#041329",
+                "bg-hover": "#233554",
+                "secondary-fixed-dim": "#00d9ff",
+                "surface-container-lowest": "#010e24",
+                "primary-fixed": "#5ffbd6",
+                "on-primary-container": "#00725e",
+                "error-container": "#93000a",
+                "border-low-opacity": "rgba(100, 255, 218, 0.1)",
+                "surface-variant": "#27354c"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "gutter": "24px",
+                "section-padding": "120px",
+                "unit": "8px",
+                "margin-mobile": "24px",
+                "margin-desktop": "80px"
+        },
+        "fontFamily": {
+                "headline-lg-mobile": [
+                        "Geist"
+                ],
+                "code-sm": [
+                        "JetBrains Mono"
+                ],
+                "label-mono": [
+                        "JetBrains Mono"
+                ],
+                "headline-md": [
+                        "Geist"
+                ],
+                "display-xl": [
+                        "Geist"
+                ],
+                "body-lg": [
+                        "Geist"
+                ],
+                "body-md": [
+                        "Geist"
+                ],
+                "headline-lg": [
+                        "Geist"
+                ]
+        },
+        "fontSize": {
+                "headline-lg-mobile": [
+                        "32px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "code-sm": [
+                        "13px",
+                        {
+                                "lineHeight": "1.5",
+                                "letterSpacing": "0",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-mono": [
+                        "14px",
+                        {
+                                "lineHeight": "1.5",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-md": [
+                        "32px",
+                        {
+                                "lineHeight": "1.3",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "display-xl": [
+                        "80px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.04em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "letterSpacing": "0",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "letterSpacing": "0",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "600"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+</head>
+<body class="bg-background text-text-primary min-h-screen flex flex-col font-body-md overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-gutter md:px-margin-desktop h-20 bg-surface/85 backdrop-blur-md border-b border-white/10 hidden md:flex">
+<div class="font-headline-md text-headline-md font-bold text-primary magnetic-effect">
+            你的名字
+        </div>
+<nav class="flex items-center gap-8">
+<a class="relative nav-link pb-1 font-label-mono text-label-mono text-text-muted hover:text-primary transition-colors" href="#">首页</a>
+<a class="relative nav-link pb-1 font-label-mono text-label-mono text-text-muted hover:text-primary transition-colors" href="#">关于</a>
+<a class="relative nav-link nav-link-active text-primary border-b-2 border-primary pb-1 font-label-mono text-label-mono" href="#">项目经历</a>
+<a class="relative nav-link pb-1 font-label-mono text-label-mono text-text-muted hover:text-primary transition-colors" href="#">精选项目</a>
+<a class="relative nav-link pb-1 font-label-mono text-label-mono text-text-muted hover:text-primary transition-colors" href="#">联系我</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="font-label-mono text-label-mono text-text-primary border border-primary-container px-4 py-2 rounded hover:bg-white/5 transition-all duration-300 magnetic-effect active:scale-95">
+                下载简历
+            </button>
+<button aria-label="Toggle Dark Mode" class="text-text-muted hover:text-primary transition-colors magnetic-effect active:scale-95">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</div>
+</header>
+<!-- SideNavBar (Mobile) -->
+<div class="md:hidden fixed bottom-0 w-full z-50 bg-surface border-t border-white/10 flex justify-around items-center h-16 px-4">
+<a class="flex flex-col items-center justify-center text-text-muted hover:text-secondary-fixed-dim transition-colors w-1/5" href="#">
+<span class="material-symbols-outlined mb-1 text-[20px]">home</span>
+<span class="font-label-mono text-[10px] uppercase tracking-wider">首页</span>
+</a>
+<a class="flex flex-col items-center justify-center text-text-muted hover:text-secondary-fixed-dim transition-colors w-1/5" href="#">
+<span class="material-symbols-outlined mb-1 text-[20px]">person</span>
+<span class="font-label-mono text-[10px] uppercase tracking-wider">关于</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary font-bold w-1/5" href="#">
+<span class="material-symbols-outlined mb-1 text-[20px] text-primary-container" style="font-variation-settings: 'FILL' 1;">work</span>
+<span class="font-label-mono text-[10px] uppercase tracking-wider text-primary-container">经历</span>
+</a>
+<a class="flex flex-col items-center justify-center text-text-muted hover:text-secondary-fixed-dim transition-colors w-1/5" href="#">
+<span class="material-symbols-outlined mb-1 text-[20px]">folder</span>
+<span class="font-label-mono text-[10px] uppercase tracking-wider">项目</span>
+</a>
+<a class="flex flex-col items-center justify-center text-text-muted hover:text-secondary-fixed-dim transition-colors w-1/5" href="#">
+<span class="material-symbols-outlined mb-1 text-[20px]">mail</span>
+<span class="font-label-mono text-[10px] uppercase tracking-wider">联系我</span>
+</a>
+</div>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 md:pt-32 pb-section-padding px-gutter md:px-margin-desktop max-w-[1440px] mx-auto w-full">
+<!-- Experience Section -->
+<section class="mb-section-padding" id="experience">
+<div class="flex items-center gap-4 mb-16">
+<span class="font-label-mono text-label-mono text-primary-container">01.</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">项目经历</h2>
+<div class="h-px bg-white/10 flex-grow ml-4 max-w-xs"></div>
+</div>
+<div class="relative pl-8 md:pl-0">
+<!-- Desktop Layout: Split Timeline -->
+<div class="hidden md:block absolute left-[50%] top-0 bottom-0 timeline-line transform -translate-x-1/2"></div>
+<!-- Mobile Layout: Left Timeline -->
+<div class="md:hidden absolute left-0 top-0 bottom-0 timeline-line"></div>
+<div class="space-y-24">
+<!-- Experience Item 1 -->
+<div class="relative flex flex-col md:flex-row items-center justify-between group">
+<!-- Desktop Node -->
+<div class="hidden md:block absolute left-[50%] w-4 h-4 rounded-full bg-surface border-2 border-primary-container transform -translate-x-1/2 z-10 group-hover:bg-primary-container group-hover:shadow-[0_0_15px_rgba(100,255,218,0.5)] transition-all duration-300"></div>
+<!-- Mobile Node -->
+<div class="md:hidden absolute left-[-4px] w-3 h-3 rounded-full bg-surface border-2 border-primary-container z-10"></div>
+<!-- Content Left (Empty on Desktop for alternating) -->
+<div class="hidden md:block w-[45%] text-right pr-8">
+<p class="font-label-mono text-label-mono text-primary-container mb-2">2021 — 至今</p>
+</div>
+<!-- Content Right / Full Width Mobile -->
+<div class="w-full md:w-[45%] pl-6 md:pl-8">
+<div class="glass-panel p-8 rounded-lg ambient-glow transition-all duration-300">
+<h3 class="font-headline-md text-[24px] text-primary mb-1">高级 AI 产品设计师</h3>
+<p class="font-body-lg text-body-lg text-text-primary font-semibold mb-4">TechNova Core</p>
+<p class="md:hidden font-label-mono text-label-mono text-primary-container mb-4">2021 — 至今</p>
+<ul class="space-y-3 font-body-md text-text-muted">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary-container mr-2 text-[18px] mt-1">arrow_right</span>
+                                        主导生成式 AI 界面设计，通过直观的空间布局将用户留存率提高了 45%。
+                                    </li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary-container mr-2 text-[18px] mt-1">arrow_right</span>
+                                        构建了一个利用 Web3 美学原则和动态极简主义的设计系统。
+                                    </li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Experience Item 2 -->
+<div class="relative flex flex-col md:flex-row-reverse items-center justify-between group">
+<!-- Desktop Node -->
+<div class="hidden md:block absolute left-[50%] w-4 h-4 rounded-full bg-surface border-2 border-text-muted transform -translate-x-1/2 z-10 group-hover:border-primary-container group-hover:bg-primary-container group-hover:shadow-[0_0_15px_rgba(100,255,218,0.5)] transition-all duration-300"></div>
+<!-- Mobile Node -->
+<div class="md:hidden absolute left-[-4px] w-3 h-3 rounded-full bg-surface border-2 border-text-muted z-10"></div>
+<!-- Content Right (Empty on Desktop for alternating) -->
+<div class="hidden md:block w-[45%] pl-8">
+<p class="font-label-mono text-label-mono text-primary-container mb-2">2018 — 2021</p>
+</div>
+<!-- Content Left / Full Width Mobile -->
+<div class="w-full md:w-[45%] pl-6 md:pr-8 md:pl-0 text-left md:text-right">
+<div class="glass-panel p-8 rounded-lg ambient-glow transition-all duration-300 text-left">
+<h3 class="font-headline-md text-[24px] text-primary mb-1">UX/UI 工程师</h3>
+<p class="font-body-lg text-body-lg text-text-primary font-semibold mb-4">DataSphere Analytics</p>
+<p class="md:hidden font-label-mono text-label-mono text-primary-container mb-4">2018 — 2021</p>
+<ul class="space-y-3 font-body-md text-text-muted">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary-container mr-2 text-[18px] mt-1">arrow_right</span>
+                                        开发了用于企业级数据集的复杂仪表板可视化，专注于性能和清晰度。
+                                    </li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary-container mr-2 text-[18px] mt-1">arrow_right</span>
+                                        将旧版界面过渡到现代 React 组件，提高了辅助功能以符合 WCAG AA 标准。
+                                    </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section id="projects">
+<div class="flex items-center gap-4 mb-16 justify-end">
+<div class="h-px bg-white/10 flex-grow mr-4 max-w-xs hidden md:block"></div>
+<span class="font-label-mono text-label-mono text-primary-container">02.</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">精选项目</h2>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[minmax(300px,auto)]">
+<!-- Large Project Feature -->
+<div class="md:col-span-8 glass-panel rounded-xl overflow-hidden group ambient-glow flex flex-col relative min-h-[400px]">
+<div class="absolute inset-0 bg-cover bg-center opacity-30 group-hover:opacity-40 transition-opacity duration-500" data-alt="A striking digital installation art piece featuring glowing, generative geometric shapes suspended in a vast, minimalist gallery space. The room is illuminated by high-key, soft white lighting that creates a bright, modern light-mode aesthetic. The artwork relies on a sophisticated palette of deep blacks and pristine whites, punctuated by intense accents of vibrant red. The mood is serene yet technologically advanced." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAEck7GM8AJ-CQhBgRcWQXGshzXdDBgZsnR8qS2IIPREKY66SnuatwXb0CGoUHyTerHesa7eQfzTWe2Pg3tM22E2RS-c-IdHSTqfT08AO512FheBnwyxOTnWb84IOpNcxoQzd1I93izGH27AUwF224Q16FDtJG12Myp7Ppq6rwyQfPJ7vC3-PUwEOOAzFVbdSzxrmhDORKCeZNLf5peXgu1lydnPFFWNAAfbQUyW8JctUV4PSw68kMgSQA9CoWNtkSRimDoV5UCXjg');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high via-surface-container-high/80 to-transparent"></div>
+<div class="relative z-10 p-8 flex flex-col justify-end h-full">
+<p class="font-label-mono text-label-mono text-primary-container mb-2">特色项目</p>
+<h3 class="font-headline-md text-primary mb-4 group-hover:text-secondary-container transition-colors">神经网格生成器</h3>
+<div class="bg-surface/90 backdrop-blur-sm p-6 rounded border border-white/5 mb-6 text-text-muted font-body-md shadow-lg">
+                            一个基于 Web 的工具，用于使用神经网络创建复杂的生成式网格渐变。旨在允许设计师将高保真 WebGL 纹理直接导出到 React 组件中。具有实时渲染和通过动态界面进行参数调整的功能。
+                        </div>
+<div class="flex flex-wrap gap-3 mb-6">
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-3 py-1 rounded-full">React</span>
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-3 py-1 rounded-full">Three.js</span>
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-3 py-1 rounded-full">TensorFlow.js</span>
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-3 py-1 rounded-full">WebGL</span>
+</div>
+<div class="flex gap-4">
+<a aria-label="GitHub Repository" class="text-text-primary hover:text-primary-container transition-colors" href="#"><span class="material-symbols-outlined text-[24px]">code</span></a>
+<a aria-label="External Link" class="text-text-primary hover:text-primary-container transition-colors" href="#"><span class="material-symbols-outlined text-[24px]">open_in_new</span></a>
+</div>
+</div>
+</div>
+<!-- Secondary Project 1 -->
+<div class="md:col-span-4 glass-panel rounded-xl overflow-hidden group ambient-glow flex flex-col p-8">
+<div class="flex justify-between items-center mb-8">
+<span class="material-symbols-outlined text-[40px] text-primary-container">folder_open</span>
+<div class="flex gap-4">
+<a class="text-text-muted hover:text-primary-container transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">open_in_new</span></a>
+</div>
+</div>
+<h3 class="font-headline-md text-[24px] text-primary mb-3 group-hover:text-primary-container transition-colors">去中心化金库</h3>
+<p class="font-body-md text-text-muted mb-6 flex-grow">
+                        一个用于数字资产的安全的多重签名钱包界面。专注于排版层次结构，以清晰的格式呈现复杂的加密状态。
+                    </p>
+<div class="flex flex-wrap gap-3 mt-auto">
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-2 py-1 rounded">Solidity</span>
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-2 py-1 rounded">Next.js</span>
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-2 py-1 rounded">Ethers.js</span>
+</div>
+</div>
+<!-- Secondary Project 2 -->
+<div class="md:col-span-4 glass-panel rounded-xl overflow-hidden group ambient-glow flex flex-col p-8">
+<div class="flex justify-between items-center mb-8">
+<span class="material-symbols-outlined text-[40px] text-primary-container">folder_open</span>
+<div class="flex gap-4">
+<a class="text-text-muted hover:text-primary-container transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">code</span></a>
+<a class="text-text-muted hover:text-primary-container transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">open_in_new</span></a>
+</div>
+</div>
+<h3 class="font-headline-md text-[24px] text-primary mb-3 group-hover:text-primary-container transition-colors">量子 UI 库</h3>
+<p class="font-body-md text-text-muted mb-6 flex-grow">
+                        一个实现“动态极简主义”设计语言的开源组件库。具有高级玻璃拟态和磁性交互实用程序。
+                    </p>
+<div class="flex flex-wrap gap-3 mt-auto">
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-2 py-1 rounded">TypeScript</span>
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-2 py-1 rounded">Tailwind CSS</span>
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-2 py-1 rounded">Framer Motion</span>
+</div>
+</div>
+<!-- Secondary Project 3 -->
+<div class="md:col-span-8 glass-panel rounded-xl overflow-hidden group ambient-glow flex flex-col relative min-h-[300px]">
+<div class="absolute inset-0 bg-cover bg-center opacity-20 group-hover:opacity-30 transition-opacity duration-500" data-alt="A sophisticated digital interface displaying abstract data visualizations in a dark environment. The scene is illuminated by subtle, glowing neon accents in teal and cyan against a deep ocean blue background. The aesthetic represents a modern, technical dashboard with clean lines, minimal typography, and glassmorphic panels floating in virtual space." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDtzXmWd6dwCAK6tMJstew3X-u_xEkUih3GTsAIxYJ-oMsVp5xQSQcG2q_tQsRCY4lmq9kL2qOIRD7Q6UO9tgtzksEWIsljEt43iHhMOq2fZiW4sM3CTI9FQa0v6xb8amEFFU7rv-vMZh7dzxVoSaXK25wV-t4goS-GeBY04j76c0vWwtQDDWuyJBONyC-2GVmeJe9XCgWzH_8_1A7JuAkxWDwJGHesP-2dN6xUsG0kICeILk1EupyCdLD8a5AIT2b1LvWM8Bygf7U');"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-high via-surface-container-high/90 to-transparent"></div>
+<div class="relative z-10 p-8 flex flex-col justify-center h-full w-full md:w-2/3">
+<p class="font-label-mono text-label-mono text-primary-container mb-2">概念设计</p>
+<h3 class="font-headline-md text-[28px] text-primary mb-4 group-hover:text-secondary-container transition-colors">轨道分析</h3>
+<p class="text-text-muted font-body-md mb-6">
+                            一个用于跟踪轨道卫星遥测的推测性仪表板。用空间径向图替换传统图表，以实时可视化轨道衰减和碰撞概率。
+                        </p>
+<div class="flex flex-wrap gap-3 mb-6">
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-3 py-1 rounded-full">D3.js</span>
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-3 py-1 rounded-full">Vue 3</span>
+<span class="font-code-sm text-code-sm text-text-muted tech-tag px-3 py-1 rounded-full">WebSockets</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-16 text-center">
+<a class="inline-block font-label-mono text-label-mono text-primary-container border border-primary-container px-8 py-4 rounded light-sweep bg-transparent hover:bg-primary-container/10 transition-all duration-300 magnetic-effect" href="#">
+                    查看全部归档
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding px-gutter md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-8 bg-surface-container-lowest border-t border-white/5 transition-opacity duration-200 mt-auto">
+<div class="font-label-mono text-label-mono text-primary">
+            © 2024 你的名字。 精心构建。
+        </div>
+<div class="flex gap-6">
+<a class="font-body-md text-body-md text-text-muted hover:text-secondary-container transition-colors" href="#">LinkedIn</a>
+<a class="font-body-md text-body-md text-text-muted hover:text-secondary-container transition-colors" href="#">GitHub</a>
+<a class="font-body-md text-body-md text-text-muted hover:text-secondary-container transition-colors" href="#">Twitter</a>
+</div>
+</footer>
+<script>
+        // Simple magnetic effect for buttons
+        const magneticElements = document.querySelectorAll('.magnetic-effect');
+        
+        magneticElements.forEach(elem => {
+            elem.addEventListener('mousemove', (e) => {
+                const rect = elem.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                
+                // Max movement 10px
+                const xMove = (x / (rect.width / 2)) * 10;
+                const yMove = (y / (rect.height / 2)) * 10;
+                
+                elem.style.transform = `translate(${xMove}px, ${yMove}px)`;
+            });
+            
+            elem.addEventListener('mouseleave', () => {
+                elem.style.transform = 'translate(0px, 0px)';
+            });
+        });
+    </script>
+</body></html>

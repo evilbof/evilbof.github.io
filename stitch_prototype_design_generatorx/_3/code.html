@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>关于我 | AI 产品专家</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-container": "#005b6c",
+                      "surface-bright": "#2c3951",
+                      "surface-tint": "#38debb",
+                      "background": "#041329",
+                      "secondary-fixed": "#aeecff",
+                      "tertiary-fixed-dim": "#b6c6ed",
+                      "on-tertiary-fixed-variant": "#374767",
+                      "on-primary-fixed-variant": "#005142",
+                      "on-primary-fixed": "#002019",
+                      "surface-container-high": "#1c2a41",
+                      "text-primary": "#CCD6F6",
+                      "secondary-container": "#00d9ff",
+                      "inverse-surface": "#d6e3ff",
+                      "outline-variant": "#3c4a45",
+                      "tertiary": "#ffffff",
+                      "text-muted": "#8892B0",
+                      "surface-container-low": "#0d1c32",
+                      "surface-container": "#112036",
+                      "on-tertiary-fixed": "#091b39",
+                      "on-tertiary-container": "#556486",
+                      "error": "#ffb4ab",
+                      "on-tertiary": "#20304f",
+                      "on-error": "#690005",
+                      "outline": "#85948e",
+                      "on-surface": "#d6e3ff",
+                      "inverse-primary": "#006b58",
+                      "on-secondary-fixed-variant": "#004e5d",
+                      "primary": "#ffffff",
+                      "on-primary": "#00382d",
+                      "primary-container": "#5ffbd6",
+                      "on-secondary": "#003641",
+                      "inverse-on-surface": "#233148",
+                      "surface": "#041329",
+                      "on-error-container": "#ffdad6",
+                      "primary-fixed-dim": "#38debb",
+                      "on-surface-variant": "#bacac3",
+                      "surface-container-highest": "#27354c",
+                      "on-background": "#d6e3ff",
+                      "tertiary-fixed": "#d8e2ff",
+                      "on-secondary-fixed": "#001f26",
+                      "secondary": "#aeecff",
+                      "tertiary-container": "#d8e2ff",
+                      "surface-dim": "#041329",
+                      "bg-hover": "#233554",
+                      "secondary-fixed-dim": "#00d9ff",
+                      "surface-container-lowest": "#010e24",
+                      "primary-fixed": "#5ffbd6",
+                      "on-primary-container": "#00725e",
+                      "error-container": "#93000a",
+                      "border-low-opacity": "rgba(100, 255, 218, 0.1)",
+                      "surface-variant": "#27354c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "section-padding": "120px",
+                      "unit": "8px",
+                      "margin-mobile": "24px",
+                      "margin-desktop": "80px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Geist"
+                      ],
+                      "code-sm": [
+                              "JetBrains Mono"
+                      ],
+                      "label-mono": [
+                              "JetBrains Mono"
+                      ],
+                      "headline-md": [
+                              "Geist"
+                      ],
+                      "display-xl": [
+                              "Geist"
+                      ],
+                      "body-lg": [
+                              "Geist"
+                      ],
+                      "body-md": [
+                              "Geist"
+                      ],
+                      "headline-lg": [
+                              "Geist"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "code-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-mono": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-xl": [
+                              "80px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.04em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.text-primary');
+            scroll-behavior: smooth;
+        }
+        
+        .ambient-glow {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(100, 255, 218, 0.05) 0%, rgba(4, 19, 41, 0) 70%);
+            pointer-events: none;
+            z-index: 0;
+            top: 50%;
+            left: 80%;
+            transform: translate(-50%, -50%);
+        }
+
+        .mesh-bg {
+            background: 
+                radial-gradient(at 0% 0%, rgba(17, 34, 64, 0.5) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(0, 217, 255, 0.05) 0px, transparent 50%);
+        }
+        
+        .abstract-card {
+            background: linear-gradient(145deg, theme('colors.surface-container') 0%, theme('colors.background') 100%);
+            border: 1px solid theme('colors.border-low-opacity');
+            position: relative;
+            overflow: hidden;
+        }
+
+        .abstract-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(to right, theme('colors.border-low-opacity') 1px, transparent 1px),
+                              linear-gradient(to bottom, theme('colors.border-low-opacity') 1px, transparent 1px);
+            background-size: 24px 24px;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- Ambient Background Glow -->
+<div class="ambient-glow"></div>
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-gutter md:px-margin-desktop h-20 bg-surface/85 backdrop-blur-md border-b border-white/10 hidden md:flex transition-transform duration-300" id="top-nav">
+<div class="font-headline-md text-headline-md font-bold text-primary">Your Name</div>
+<ul class="flex items-center gap-8">
+<li>
+<a class="text-text-muted hover:text-primary transition-colors font-label-mono text-label-mono hover:bg-white/5 transition-all duration-300 px-3 py-2 rounded-DEFAULT flex items-center relative group" href="#">
+<span class="mr-2 opacity-50 group-hover:opacity-100 transition-opacity">01.</span> 首页
+                </a>
+</li>
+<li>
+<a class="text-primary border-b-2 border-primary pb-1 font-label-mono text-label-mono hover:bg-white/5 transition-all duration-300 px-3 py-2 rounded-DEFAULT flex items-center relative group" href="#">
+<span class="mr-2 text-secondary-container">02.</span> 关于
+                </a>
+</li>
+<li>
+<a class="text-text-muted hover:text-primary transition-colors font-label-mono text-label-mono hover:bg-white/5 transition-all duration-300 px-3 py-2 rounded-DEFAULT flex items-center relative group" href="#">
+<span class="mr-2 opacity-50 group-hover:opacity-100 transition-opacity">03.</span> 经历
+                </a>
+</li>
+<li>
+<a class="text-text-muted hover:text-primary transition-colors font-label-mono text-label-mono hover:bg-white/5 transition-all duration-300 px-3 py-2 rounded-DEFAULT flex items-center relative group" href="#">
+<span class="mr-2 opacity-50 group-hover:opacity-100 transition-opacity">04.</span> 项目
+                </a>
+</li>
+<li>
+<a class="text-text-muted hover:text-primary transition-colors font-label-mono text-label-mono hover:bg-white/5 transition-all duration-300 px-3 py-2 rounded-DEFAULT flex items-center relative group" href="#">
+<span class="mr-2 opacity-50 group-hover:opacity-100 transition-opacity">05.</span> 联系
+                </a>
+</li>
+</ul>
+<div class="flex items-center gap-4">
+<button class="text-text-muted hover:text-primary transition-colors p-2 rounded-full hover:bg-white/5">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+<button class="font-label-mono text-label-mono px-6 py-3 rounded-DEFAULT border border-primary-container text-primary-container hover:bg-primary-container/10 transition-colors active:scale-95">
+                下载简历
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[120px] pb-section-padding px-gutter md:px-margin-desktop relative z-10 flex items-center justify-center min-h-screen">
+<section class="max-w-7xl w-full mx-auto" id="about">
+<div class="flex items-center gap-4 mb-12">
+<h2 class="font-headline-lg text-headline-lg text-primary flex items-center gap-2">
+<span class="font-label-mono text-label-mono text-secondary-container font-normal opacity-80 mt-2">02.</span> 关于我
+                </h2>
+<div class="h-px bg-border-low-opacity flex-grow max-w-[300px] ml-4"></div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-start">
+<!-- Left Column: Content (60%) -->
+<div class="lg:col-span-7 space-y-8">
+<div class="space-y-6 font-body-lg text-body-lg text-text-muted">
+<p class="leading-relaxed">
+                            你好！我是 <span class="text-primary font-semibold">Your Name</span>，我专注于人工智能与以人为本的产品设计的交叉领域。我的旅程始于对复杂系统的热爱，最终演变为构建直观且响应迅速的智能界面。
+                        </p>
+<p class="leading-relaxed">
+                            时至今日，我有幸在一家高增长的初创公司、一家传统机构以及一家领先的科技公司工作过。目前，我的主要工作是为 <span class="text-secondary-container relative inline-block group cursor-pointer">
+                                Upstatement
+                                <span class="absolute bottom-0 left-0 w-full h-px bg-secondary-container transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+</span> 的各种客户构建无障碍、包容性的 AI 产品和数字体验。
+                        </p>
+<p class="leading-relaxed">
+                            最近，我还发布了一个用于生成式 UI 组件的开源框架，使设计工程团队能够进行快速原型制作。
+                        </p>
+<p class="leading-relaxed">
+                            以下是我最近使用的一些技术：
+                        </p>
+</div>
+<!-- Skill Pills -->
+<ul class="grid grid-cols-2 gap-x-4 gap-y-3 font-label-mono text-label-mono text-text-muted mt-8">
+<li class="flex items-center gap-2 before:content-['▹'] before:text-secondary-container before:text-lg">
+<span class="bg-surface-container border border-border-low-opacity px-3 py-1 rounded-full hover:border-secondary-container hover:text-primary transition-colors cursor-default">JavaScript (ES6+)</span>
+</li>
+<li class="flex items-center gap-2 before:content-['▹'] before:text-secondary-container before:text-lg">
+<span class="bg-surface-container border border-border-low-opacity px-3 py-1 rounded-full hover:border-secondary-container hover:text-primary transition-colors cursor-default">TypeScript</span>
+</li>
+<li class="flex items-center gap-2 before:content-['▹'] before:text-secondary-container before:text-lg">
+<span class="bg-surface-container border border-border-low-opacity px-3 py-1 rounded-full hover:border-secondary-container hover:text-primary transition-colors cursor-default">React / Next.js</span>
+</li>
+<li class="flex items-center gap-2 before:content-['▹'] before:text-secondary-container before:text-lg">
+<span class="bg-surface-container border border-border-low-opacity px-3 py-1 rounded-full hover:border-secondary-container hover:text-primary transition-colors cursor-default">Python</span>
+</li>
+<li class="flex items-center gap-2 before:content-['▹'] before:text-secondary-container before:text-lg">
+<span class="bg-surface-container border border-border-low-opacity px-3 py-1 rounded-full hover:border-secondary-container hover:text-primary transition-colors cursor-default">Node.js</span>
+</li>
+<li class="flex items-center gap-2 before:content-['▹'] before:text-secondary-container before:text-lg">
+<span class="bg-surface-container border border-border-low-opacity px-3 py-1 rounded-full hover:border-secondary-container hover:text-primary transition-colors cursor-default">TensorFlow</span>
+</li>
+</ul>
+</div>
+<!-- Right Column: Abstract Geometric Card (40%) -->
+<div class="lg:col-span-5 relative group">
+<!-- Accent Backing Box -->
+<div class="absolute inset-0 border-2 border-secondary-container rounded-lg translate-x-4 translate-y-4 group-hover:translate-x-3 group-hover:translate-y-3 transition-transform duration-300 z-0 opacity-50"></div>
+<!-- Main Card -->
+<div class="abstract-card rounded-lg aspect-square w-full max-w-[400px] mx-auto z-10 relative flex items-center justify-center hover:-translate-y-1 transition-transform duration-300">
+<!-- Generative Pattern Overlay -->
+<div class="absolute inset-0 mesh-bg opacity-40 mix-blend-screen"></div>
+<!-- Central Element -->
+<div class="relative z-20 flex flex-col items-center justify-center p-8 text-center space-y-4">
+<div class="w-16 h-16 rounded-full border border-secondary-container flex items-center justify-center bg-surface-container-high/50 backdrop-blur-sm shadow-[0_0_30px_rgba(0,217,255,0.2)]">
+<span class="material-symbols-outlined text-secondary-container" style="font-size: 32px;">memory</span>
+</div>
+<div class="font-code-sm text-code-sm text-text-muted opacity-60">
+<span class="block text-secondary-container">&lt;SYSTEM_STATUS&gt;</span>
+<span class="block">优化率: 99.8%</span>
+<span class="block">延迟: 12ms</span>
+<span class="block text-secondary-container">&lt;/SYSTEM_STATUS&gt;</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full py-section-padding px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-8 bg-surface-container-lowest border-t border-white/5 relative z-10">
+<div class="font-label-mono text-label-mono text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container" style="font-size: 16px;">terminal</span>
+            © 2024 Your Name. 精心打造。
+        </div>
+<ul class="flex items-center gap-6">
+<li>
+<a class="text-text-muted hover:text-secondary-container transition-colors duration-200 p-2 block" href="#">
+<span class="sr-only">LinkedIn</span>
+<svg class="feather feather-linkedin" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect height="12" width="4" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+</a>
+</li>
+<li>
+<a class="text-text-muted hover:text-secondary-container transition-colors duration-200 p-2 block" href="#">
+<span class="sr-only">GitHub</span>
+<svg class="feather feather-github" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+</a>
+</li>
+<li>
+<a class="text-text-muted hover:text-secondary-container transition-colors duration-200 p-2 block" href="#">
+<span class="sr-only">Twitter</span>
+<svg class="feather feather-twitter" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+</a>
+</li>
+</ul>
+</footer>
+<script>
+        // Simple nav scroll effect
+        const topNav = document.getElementById('top-nav');
+        let lastScrollY = window.scrollY;
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                topNav.classList.add('shadow-lg', 'bg-surface/95');
+                topNav.classList.remove('bg-surface/85');
+            } else {
+                topNav.classList.remove('shadow-lg', 'bg-surface/95');
+                topNav.classList.add('bg-surface/85');
+            }
+            lastScrollY = window.scrollY;
+        });
+    </script>
+</body></html>
